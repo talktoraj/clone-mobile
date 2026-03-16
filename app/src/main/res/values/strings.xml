@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Clone Mobile Guidance</string>
+    <string name="accessibility_description">This service helps guide you through finding and managing device settings.</string>
+</resources>
